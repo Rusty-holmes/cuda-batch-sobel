@@ -1,0 +1,7 @@
+Generated 256 images (128x128; 4,194,304 pixels) in data\input with seed 2026
+GPU: NVIDIA GeForce GTX 1650 (device 0)
+Batch: 256 images, 128x128 each, 4194304 pixels total
+CUDA kernel: 0.886 ms, 4731.329 megapixels/s
+Output: data\output
+Verification: PASS - 256 images, 4,194,304 pixels checked, 0 mismatches
+Proof artifacts: proof

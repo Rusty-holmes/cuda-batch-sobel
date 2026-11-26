@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "input_images": 256,
+  "dimensions": [
+    128,
+    128
+  ],
+  "total_pixels": 4194304,
+  "compared_output_pixels": 4194304,
+  "mismatched_pixels": 0,
+  "nonzero_edge_pixels": 2615101,
+  "visual_samples": 8,
+  "reference": "NumPy implementation of the same 3x3 Sobel L1 magnitude with zero-valued borders"
+}
